@@ -73,6 +73,15 @@
       .hero { flex-direction: column; text-align: center; padding: 1.5rem; }
       .projects-grid { grid-template-columns: 1fr; }
     }
+
+    /* 技能標籤雲樣式 (版本 B) */
+.skills-container { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+.skill-tag {
+  background: #e0e7ff; color: var(--primary); padding: 0.5rem 1.1rem;
+  border-radius: 999px; font-weight: 600; transition: transform 0.2s, background-color 0.2s;
+}
+.skill-tag:hover { transform: scale(1.05); background: #c7d2fe; }
+
   </style>
 </head>
 <body>
@@ -104,7 +113,13 @@
     <!-- 2. 技能展示區 -->
     <section id="skills">
       <h2>專業技能 Skills</h2>
-      <p class="skills-placeholder">技能模組建置中...</p>
+      <div class="skills-container">
+  <span class="skill-tag">HTML5 / CSS3 響應式設計</span>
+  <span class="skill-tag">Java 程式設計基礎</span>
+  <span class="skill-tag">Git / GitHub 版本控制</span>
+  <span class="skill-tag">簡報製作與視覺排版</span>
+  <span class="skill-tag">團隊溝通與專案協作</span>
+</div>
     </section>
 
     <!-- 3. 工作／經歷時間軸 -->
