@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Terrisa Lai | 個人簡歷 Portfolio</title>
+  <title>Mini | 個人簡歷 Portfolio</title>
   <style>
     :root {
       --primary: #2563eb;
@@ -73,7 +73,13 @@
       .hero { flex-direction: column; text-align: center; padding: 1.5rem; }
       .projects-grid { grid-template-columns: 1fr; }
     }
-  </style>
+ 
+.skill-bar-item { margin-bottom: 1.25rem; }
+.skill-bar-header { display: flex; justify-content: space-between; font-weight: 600; margin-bottom: 0.35rem; }
+.skill-bar-bg { background: #e2e8f0; height: 10px; border-radius: 5px; overflow: hidden; }
+.skill-bar-fill { background: var(--primary); height: 100%; border-radius: 5px; } 
+
+ </style>
 </head>
 <body>
 
@@ -104,7 +110,22 @@
     <!-- 2. 技能展示區 -->
     <section id="skills">
       <h2>專業技能 Skills</h2>
-      <p class="skills-placeholder">技能模組建置中...</p>
+      <div class="skill-bar-item">
+  <div class="skill-bar-header"><span>HTML5 / CSS3 響應式設計</span><span>85%</span></div>
+  <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 85%;"></div></div>
+</div>
+<div class="skill-bar-item">
+  <div class="skill-bar-header"><span>Java 程式設計基礎</span><span>80%</span></div>
+  <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 80%;"></div></div>
+</div>
+<div class="skill-bar-item">
+  <div class="skill-bar-header"><span>Git / GitHub 版本控制</span><span>75%</span></div>
+  <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 75%;"></div></div>
+</div>
+<div class="skill-bar-item">
+  <div class="skill-bar-header"><span>簡報製作與團隊溝通</span><span>90%</span></div>
+  <div class="skill-bar-bg"><div class="skill-bar-fill" style="width: 90%;"></div></div>
+</div>
     </section>
 
     <!-- 3. 工作／經歷時間軸 -->
