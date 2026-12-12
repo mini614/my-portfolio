@@ -66,6 +66,13 @@
     .card h3 { margin-bottom: 0.5rem; }
     .card .role { font-size: 0.85rem; color: var(--primary); margin-bottom: 0.75rem; font-weight: 600; }
     .card p { font-size: 0.95rem; color: var(--muted); }
+    
+    @media (max-width: 600px) {
+      nav { flex-direction: column; gap: 0.5rem; }
+      nav a { margin: 0 0.75rem; }
+      .hero { flex-direction: column; text-align: center; padding: 1.5rem; }
+      .projects-grid { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
